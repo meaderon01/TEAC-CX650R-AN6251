@@ -11,7 +11,7 @@ A plug-in replacement for the AN6251 controller at U608 in the TEAC CX-650R cass
 
 To view every guide offline, extract the project ZIP and open `guides/index.html` in a browser.
 
-<img src="hardware/Rev_A2/CX650R_A2_View.png" width="385" alt="Rendered Rev A2 adapter with a 2N7002 and two resistors on the right edge beside pin 20">
+<img src="https://github.com/user-attachments/assets/78e929ae-082b-4ad6-932e-c05775902212" width="385" alt="Rendered Rev A2 adapter with a 2N7002 and two resistors on the right edge beside pin 20">
 
 ## Choose your board
 

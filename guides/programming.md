@@ -9,14 +9,14 @@ Choose the installer for the revision printed on your board. [Rev A1](../program
 
 ## 1 · Wire J2 and run the read-only check
 
-[Open full-size PNG](images/programming-1.png) · [Direct PNG](images/programming-1.png?raw=true)
+[Open full-size image](https://github.com/user-attachments/assets/6e095659-efa5-4e13-96a7-3e5413ddad13) · [Download original PNG](images/programming-1.png?raw=true)
 
-[![Classic Nano to J2 pin map, header orientation and the PowerShell check before flashing.](images/programming-1.png)](images/programming-1.png)
+[![Classic Nano to J2 pin map, header orientation and the PowerShell check before flashing.](https://github.com/user-attachments/assets/6e095659-efa5-4e13-96a7-3e5413ddad13)](https://github.com/user-attachments/assets/6e095659-efa5-4e13-96a7-3e5413ddad13)
 
 ## 2 · Install v1.3 and verify record protection
 
-[Open full-size PNG](images/programming-2.png) · [Direct PNG](images/programming-2.png?raw=true)
+[Open full-size image](https://github.com/user-attachments/assets/23c3c440-c612-4749-8c5b-42ec4293223d) · [Download original PNG](images/programming-2.png?raw=true)
 
-[![Programming steps, JP1 and JP2 positions, protected-side checks and the manual recording sequence.](images/programming-2.png)](images/programming-2.png)
+[![Programming steps, JP1 and JP2 positions, protected-side checks and the manual recording sequence.](https://github.com/user-attachments/assets/23c3c440-c612-4749-8c5b-42ec4293223d)](https://github.com/user-attachments/assets/23c3c440-c612-4749-8c5b-42ec4293223d)
 
 [Back to all guides](README.md)
