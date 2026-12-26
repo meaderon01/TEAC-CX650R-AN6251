@@ -1,5 +1,11 @@
 TEAC CX-650R  /  U608 replacement  /  StockStop v1.3
 
+USE AT YOUR OWN RISK. This prototype is provided as-is, without warranty.
+Programming erases the target. TIMER REC can erase a tape on power-up.
+Keep JP2 open and use a disposable cassette for initial checks.
+
+Illustrated instructions on GitHub: ../guides/programming.md
+
 Open CX650R_v1.3_Instructions.pdf. Both all-in-one boards use the same
 firmware. Use the folder matching the REV label printed on your PCB.
 Leave the files together when extracting. No need to compile.
@@ -7,7 +13,7 @@ Leave the files together when extracting. No need to compile.
 Rev_A1    First ten boards. Pin 20 needs the 2N7002 retrofit for timer use.
           See Reference/CX650R_A1_2N7002_Solder_Map.pdf.
 Rev_A2    Timer driver on the board. No retrofit.
-Source    Arduino sketch, both required headers, build and test scripts.
+../firmware  Arduino sketch, both required headers, build and test scripts.
 Reference Timer results, Rev A1 solder map and Rev A2 board guide.
 
 These files target the dedicated ATmega32U4-AU PCB, 5 V, 16 MHz.

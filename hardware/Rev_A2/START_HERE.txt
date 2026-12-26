@@ -1,5 +1,9 @@
 TEAC CX-650R  /  AN6251 replacement  /  Rev A2  /  5 V, 16 MHz
-Prototype. Test one assembled board before releasing a production run.
+USE AT YOUR OWN RISK. This prototype is provided as-is, without warranty.
+Test one assembled board before releasing a production run. Use a disposable
+cassette. With JP2 fitted, TIMER REC can erase a tape when power returns.
+
+Illustrated assembly guide on GitHub: ../../guides/a2-assembly.md
 
 Read ../../programming/Reference/CX650R_A2_Guide.pdf. Page 1 shows the assembly and page 2 shows copper
 connections at the timer driver. Page 3 has order settings and the printed

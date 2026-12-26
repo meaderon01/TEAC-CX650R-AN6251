@@ -2,9 +2,12 @@
 
 A plug-in replacement for the AN6251 controller at U608 in the TEAC CX-650R cassette deck. An ATmega32U4 running StockStop v1.3 drives a 74ACT244 buffer and reads the existing deck controls. A 2N7002 operates the original timer switch through socket pin 20.
 
+> [!WARNING]
+> **Use at your own risk.** This experimental hardware and firmware are provided as-is, without warranty. Installation or operation can damage the deck or erase recordings. With JP2 fitted, TIMER REC can overwrite a writable tape when power returns. Start with TIMER OFF, JP2 removed and a disposable cassette.
+
 **Prototype status** · Firmware and circuit simulations passed. Physical cassette operation, record protection, audio and socket clearance still need verification on the deck. Compatibility with other decks has not been established.
 
-[Programming guide](programming/CX650R_v1.3_Instructions.pdf) · [Firmware source](firmware/TEAC6251_v13/) · [Rev A2 schematic](hardware/Rev_A2/CX650R_A2_Schematic.pdf) · [Timer tests](simulation/CX650R_Timer_Test.pdf)
+**[Browse all six illustrated guides](guides/README.md)** · [Programming](guides/programming.md) · [Timer tests](guides/timer.md) · [Firmware source](firmware/TEAC6251_v13/)
 
 <img src="hardware/Rev_A2/CX650R_A2_View.png" width="385" alt="Rendered Rev A2 adapter with a 2N7002 and two resistors on the right edge beside pin 20">
 
@@ -14,8 +17,8 @@ Both boards run the same **5 V, 16 MHz ATmega32U4-AU** firmware without a bootlo
 
 | Hardware | Timer circuit | Programming files |
 | --- | --- | --- |
-| [Rev A1](hardware/Rev_A1/) | Add the 2N7002 and two resistors for timer use. See the [solder map](programming/Reference/CX650R_A1_2N7002_Solder_Map.pdf). | [Rev_A1](programming/Rev_A1/) |
-| [Rev A2](hardware/Rev_A2/) | Q1, R19 and R20 are integrated. No extra wire or deck modification is required. | [Rev_A2](programming/Rev_A2/) |
+| [Rev A1](hardware/Rev_A1/) · [Schematic](guides/a1-schematic.md) | Add the 2N7002 and two resistors for timer use. See the [solder map](guides/a1-retrofit.md). | [Rev_A1](programming/Rev_A1/) |
+| [Rev A2](hardware/Rev_A2/) · [Schematic](guides/a2-schematic.md) | Q1, R19 and R20 are integrated. Check their positions in the [assembly guide](guides/a2-assembly.md). | [Rev_A2](programming/Rev_A2/) |
 
 For either revision, U2 lead 32 drives the gate through 1 kΩ. A 10 kΩ pull-down holds the gate low at reset. The 2N7002 source is grounded and the drain connects to J1 pin 20. **Never wire PC7 directly to pin 20.**
 
@@ -53,7 +56,7 @@ For manual recording, hold REC and one PLAY key together for about half a second
 
 ## Board files
 
-The [Rev A2 assembly guide](programming/Reference/CX650R_A2_Guide.pdf) covers the 27 × 36 mm four-layer board, 24-pin plug and first-article tests. The [assembly drawing](hardware/Rev_A2/CX650R_A2_Assembly.png) identifies pin 20 and the new parts. Open the editable [KiCad 10 project](hardware/Rev_A2/KiCad/) for layout changes.
+The [Rev A2 assembly guide](guides/a2-assembly.md) covers the 27 × 36 mm four-layer board, 24-pin plug and first-article tests. The [assembly drawing](hardware/Rev_A2/CX650R_A2_Assembly.png) identifies pin 20 and the new parts. Open the editable [KiCad 10 project](hardware/Rev_A2/KiCad/) for layout changes.
 
 Use matching Gerbers, BOM and CPL from [01_Order_38](hardware/Rev_A2/01_Order_38/) for top-side assembly including the three headers. The [35-part option](hardware/Rev_A2/02_SMD_only_35/) uses the same Gerbers and omits the headers. Fit the underside plug strips separately. Check the factory placement preview before ordering. Never mix the A1 and A2 order files.
 
