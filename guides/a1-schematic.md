@@ -9,8 +9,8 @@ The original drawing is marked **Rev A**. It shows the board before the timer re
 
 ## Rev A1 before retrofit
 
-[Open full-size image](https://github.com/user-attachments/assets/f58dbb92-5608-4c12-83be-493c3145e919) · [Download original PNG](images/a1-schematic-1.png?raw=true)
+[View PNG on GitHub](images/a1-schematic-1.png) · [Download original PNG](images/a1-schematic-1.png?raw=true)
 
-[![Original U608 plug, ATmega32U4, 74ACT244, ISP header and jumper connections before the timer was added.](https://github.com/user-attachments/assets/f58dbb92-5608-4c12-83be-493c3145e919)](https://github.com/user-attachments/assets/f58dbb92-5608-4c12-83be-493c3145e919)
+![Original U608 plug, ATmega32U4, 74ACT244, ISP header and jumper connections before the timer was added.](https://github.com/user-attachments/assets/f58dbb92-5608-4c12-83be-493c3145e919)
 
 [Back to all guides](README.md)

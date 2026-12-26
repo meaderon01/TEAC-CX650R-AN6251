@@ -9,8 +9,8 @@ Find Q1, R19 and R20 at the lower right. The [assembly guide](a2-assembly.md) sh
 
 ## Rev A2 with timer driver
 
-[Open full-size image](https://github.com/user-attachments/assets/a8ce01aa-a5ff-43bd-8781-bee954956e3d) · [Download original PNG](images/a2-schematic-1.png?raw=true)
+[View PNG on GitHub](images/a2-schematic-1.png) · [Download original PNG](images/a2-schematic-1.png?raw=true)
 
-[![U608 connections, ATmega32U4, 74ACT244, ISP header and the 2N7002 timer driver connected to J1 pin 20.](https://github.com/user-attachments/assets/a8ce01aa-a5ff-43bd-8781-bee954956e3d)](https://github.com/user-attachments/assets/a8ce01aa-a5ff-43bd-8781-bee954956e3d)
+![U608 connections, ATmega32U4, 74ACT244, ISP header and the 2N7002 timer driver connected to J1 pin 20.](https://github.com/user-attachments/assets/a8ce01aa-a5ff-43bd-8781-bee954956e3d)
 
 [Back to all guides](README.md)
