@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEAC CX-650R · Illustrated guides</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f2f6f6; color: #142f42; font: 1rem/1.5 system-ui, sans-serif }
+main { width: min(100% - 2rem, 76rem); margin: 1.6rem auto 3rem }
+h1,h2,h3,p { margin: .45rem 0 .8rem }
+h1,h2 { line-height: 1.15; letter-spacing: -.025em }
+h1 { font-size: clamp(1.65rem,4vw,2.6rem) }
+small { color: #006b60; font-weight: 700; letter-spacing: .12em }
+a { color: #00665a; text-underline-offset: .18em }
+a:focus-visible { outline: 3px solid #0b6896; outline-offset: 3px }
+aside { background: #fff2d7; color: #603801; padding: .85rem 1rem; border-left: .3rem solid #bf7000; margin: 1.2rem 0 }
+nav { display:grid; gap: 1rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr)) }
+nav a { background: white; padding: 1rem; border: 1px solid #bdccce; border-radius: .6rem; font-weight: 650; text-decoration: none }
+nav a:hover { border-color: #00665a; box-shadow: 0 4px 12px #142f4214 }
+nav span { font-size: .9rem; font-weight: 400; color: #395565 }
+nav img { width: 100%; height: 14rem; object-fit: contain; display: block; margin-bottom: .75rem; background: #eef2f1 }
+section { display: none; scroll-margin-top: 1.5rem }
+section:target { display: block }
+section:target ~ nav { display: none }
+section:target ~ footer { display: none }
+figure { margin: 1.75rem 0 1rem }
+figure img { width:100%; height:auto; display:block; border:1px solid #bdccce }
+figcaption { margin-bottom: .45rem; font-weight: 650 }
+footer { margin-top: 1.5rem; color: #405b6c }
+</style>
+</head>
+<body>
+<main id="index">
+<small>TEAC CX-650R &nbsp; / &nbsp; STOCKSTOP v1.3</small>
+<h1>Illustrated guides</h1>
+<aside><strong>Use at your own risk.</strong> This prototype is provided as-is, without warranty. Installation can damage the deck. With JP2 fitted, TIMER REC can overwrite a writable cassette when power returns. Start with TIMER OFF, JP2 removed and a disposable cassette.</aside>
+<section id="a1-retrofit">
+<a href="#index">← All guides</a> &nbsp; · &nbsp; <a href="../programming/Reference/CX650R_A1_2N7002_Solder_Map.pdf">Original PDF</a>
+<h2>Rev A1 · 2N7002 timer retrofit</h2>
+<p>For the original board only. Rev A2 already has the timer components.</p>
+<p><strong>Use at your own risk.</strong> Unplug the deck and remove the adapter before soldering. Never connect PC7 directly to J1 pin 20. With JP2 fitted, TIMER REC can erase a writable tape on power-up.</p>
+<figure>
+<figcaption>1 / 2 &nbsp; Locate the three solder points</figcaption>
+<a href="images/a1-retrofit-1.png"><img src="images/a1-retrofit-1.png" width="2500" height="1850" alt="Component-side view with U2 lead 32, J1 pin 20 and the ground end of C3 marked A, B and C." loading="lazy"></a>
+</figure>
+<figure>
+<figcaption>2 / 2 &nbsp; Insulate, wire and check the retrofit</figcaption>
+<a href="images/a1-retrofit-2.png"><img src="images/a1-retrofit-2.png" width="2500" height="1850" alt="Insulation area, MOSFET orientation, 1 kΩ and 10 kΩ connections and checks with JP2 open." loading="lazy"></a>
+</figure>
+<a href="#index">← All guides</a>
+</section>
+<section id="a2-assembly">
+<a href="#index">← All guides</a> &nbsp; · &nbsp; <a href="../programming/Reference/CX650R_A2_Guide.pdf">Original PDF</a>
+<h2>Rev A2 · Assembly and ordering</h2>
+<p>For the socket template, print page 3 of the PDF at 100% and check the 50 mm scale. Use <a href="../programming/START_HERE.txt">the repository instructions</a> for the installer on page 4.</p>
+<p><strong>Use at your own risk.</strong> Check the first board before ordering more. Keep JP2 open until record protection passes with a disposable tape. With JP2 fitted, TIMER REC can erase a writable tape on power-up.</p>
+<figure>
+<figcaption>1 / 4 &nbsp; Check component placement</figcaption>
+<a href="images/a2-assembly-1.png"><img src="images/a2-assembly-1.png" width="2552" height="1972" alt="Top view of Rev A2 showing Q1, R19 and R20 beside socket pin 20." loading="lazy"></a>
+</figure>
+<figure>
+<figcaption>2 / 4 &nbsp; Trace the timer circuit</figcaption>
+<a href="images/a2-assembly-2.png"><img src="images/a2-assembly-2.png" width="2552" height="1972" alt="Enlarged copper layout with separate colors for PC7, the gate, ground and the drain." loading="lazy"></a>
+</figure>
+<figure>
+<figcaption>3 / 4 &nbsp; Order the board and check socket fit</figcaption>
+<a href="images/a2-assembly-3.png"><img src="images/a2-assembly-3.png" width="2552" height="1972" alt="Four-layer stack, assembly settings, component rotation and a printable socket template with a 50 mm scale." loading="lazy"></a>
+</figure>
+<figure>
+<figcaption>4 / 4 &nbsp; Program and test one board</figcaption>
+<a href="images/a2-assembly-4.png"><img src="images/a2-assembly-4.png" width="2552" height="1972" alt="First-board inspection, Nano wiring, timer pulses and checks for record protection with JP2 removed." loading="lazy"></a>
+</figure>
+<a href="#index">← All guides</a>
+</section>
+<section id="programming">
+<a href="#index">← All guides</a> &nbsp; · &nbsp; <a href="../programming/CX650R_v1.3_Instructions.pdf">Original PDF</a>
+<h2>StockStop v1.3 · Program the adapter with a Nano</h2>
+<p>Choose the correct revision and use the <a href="../programming/START_HERE.txt">copyable programming commands</a>.</p>
+<p><strong>Use at your own risk.</strong> Keep the adapter out of the deck during programming. Flashing erases the target application, bootloader and EEPROM. Start with the read-only check. With JP2 fitted, TIMER REC can erase a writable tape on power-up.</p>
+<figure>
+<figcaption>1 / 2 &nbsp; Wire J2 and run the read-only check</figcaption>
+<a href="images/programming-1.png"><img src="images/programming-1.png" width="1870" height="2420" alt="Classic Nano to J2 pin map, header orientation and the PowerShell check before flashing." loading="lazy"></a>
+</figure>
+<figure>
+<figcaption>2 / 2 &nbsp; Install v1.3 and verify record protection</figcaption>
+<a href="images/programming-2.png"><img src="images/programming-2.png" width="1870" height="2420" alt="Programming steps, JP1 and JP2 positions, protected-side checks and the manual recording sequence." loading="lazy"></a>
+</figure>
+<a href="#index">← All guides</a>
+</section>
+<section id="timer">
+<a href="#index">← All guides</a> &nbsp; · &nbsp; <a href="../simulation/CX650R_Timer_Test.pdf">Original PDF</a>
+<h2>Timer PLAY and REC · Simulation and bench checks</h2>
+<p>The report covers Rev A2 and Rev A1 with the timer retrofit.</p>
+<p><strong>Use at your own risk.</strong> These are simulation results. Check both tape directions and record protection on the actual deck with JP2 removed before enabling recording. With JP2 fitted, TIMER REC can erase a writable tape on power-up.</p>
+<figure>
+<figcaption>1 / 2 &nbsp; Read the simulated PLAY and REC results</figcaption>
+<a href="images/timer-1.png"><img src="images/timer-1.png" width="1870" height="2420" alt="Expected timer commands, protected-side behavior and the simulated PC7 and transport signals." loading="lazy"></a>
+</figure>
+<figure>
+<figcaption>2 / 2 &nbsp; Compare bench readings with the model</figcaption>
+<a href="images/timer-2.png"><img src="images/timer-2.png" width="1870" height="2420" alt="TM2 discharge and recovery curves, predicted pin voltages, timing values and checks with JP2 open." loading="lazy"></a>
+</figure>
+<a href="#index">← All guides</a>
+</section>
+<section id="a1-schematic">
+<a href="#index">← All guides</a> &nbsp; · &nbsp; <a href="../hardware/Rev_A1/CX650R_A1_Schematic.pdf">Original PDF</a>
+<h2>Rev A1 · Original schematic</h2>
+<p>The drawing marked Rev A shows pin 20 before the <a href="#a1-retrofit">timer retrofit</a>.</p>
+<p><strong>Use at your own risk.</strong> Remove the adapter from the unplugged deck before programming or soldering. Never connect PC7 directly to J1 pin 20. With JP2 fitted, TIMER REC can erase a writable tape on power-up.</p>
+<figure>
+<figcaption>1 / 1 &nbsp; Rev A1 before retrofit</figcaption>
+<a href="images/a1-schematic-1.png"><img src="images/a1-schematic-1.png" width="4200" height="2971" alt="Original U608 plug, ATmega32U4, 74ACT244, ISP header and jumper connections before the timer was added." loading="lazy"></a>
+</figure>
+<a href="#index">← All guides</a>
+</section>
+<section id="a2-schematic">
+<a href="#index">← All guides</a> &nbsp; · &nbsp; <a href="../hardware/Rev_A2/CX650R_A2_Schematic.pdf">Original PDF</a>
+<h2>Rev A2 · Schematic with integrated timer</h2>
+<p>Q1, R19 and R20 appear at lower right. See their positions in the <a href="#a2-assembly">assembly guide</a>.</p>
+<p><strong>Use at your own risk.</strong> Remove the adapter from the unplugged deck before programming or soldering. Never connect PC7 directly to J1 pin 20. With JP2 fitted, TIMER REC can erase a writable tape on power-up.</p>
+<figure>
+<figcaption>1 / 1 &nbsp; Rev A2 with timer driver</figcaption>
+<a href="images/a2-schematic-1.png"><img src="images/a2-schematic-1.png" width="4200" height="2971" alt="U608 connections, ATmega32U4, 74ACT244, ISP header and the 2N7002 timer driver connected to J1 pin 20." loading="lazy"></a>
+</figure>
+<a href="#index">← All guides</a>
+</section>
+<nav aria-label="Choose a guide">
+<a href="#a1-retrofit"><img src="images/a1-retrofit-thumb.png" width="640" height="474" alt="">Rev A1 solder map <span> · 2 pages</span></a>
+<a href="#a2-assembly"><img src="images/a2-assembly-thumb.png" width="640" height="495" alt="">Rev A2 assembly <span> · 4 pages</span></a>
+<a href="#programming"><img src="images/programming-thumb.png" width="495" height="640" alt="">Nano programming <span> · 2 pages</span></a>
+<a href="#timer"><img src="images/timer-thumb.png" width="495" height="640" alt="">Timer tests <span> · 2 pages</span></a>
+<a href="#a1-schematic"><img src="images/a1-schematic-thumb.png" width="640" height="453" alt="">Rev A1 schematic <span> · 1 sheet</span></a>
+<a href="#a2-schematic"><img src="images/a2-schematic-thumb.png" width="640" height="453" alt="">Rev A2 schematic <span> · 1 sheet</span></a>
+</nav>
+<footer>Select a cover to read the guide, then select a page to open the full-size image.</footer>
+</main>
+</body>
+</html>

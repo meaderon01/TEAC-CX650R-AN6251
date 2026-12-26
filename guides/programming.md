@@ -9,13 +9,13 @@ Choose the installer for the revision printed on your board. [Rev A1](../program
 
 ## 1 · Wire J2 and run the read-only check
 
-[Open full-size PNG](images/programming-1.png)
+[Open full-size PNG](images/programming-1.png) · [Direct PNG](images/programming-1.png?raw=true)
 
 [![Classic Nano to J2 pin map, header orientation and the PowerShell check before flashing.](images/programming-1.png)](images/programming-1.png)
 
 ## 2 · Install v1.3 and verify record protection
 
-[Open full-size PNG](images/programming-2.png)
+[Open full-size PNG](images/programming-2.png) · [Direct PNG](images/programming-2.png?raw=true)
 
 [![Programming steps, JP1 and JP2 positions, protected-side checks and the manual recording sequence.](images/programming-2.png)](images/programming-2.png)
 

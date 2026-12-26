@@ -7,6 +7,8 @@
 
 Select a cover to read every page here on GitHub. Each guide includes full-size images and a link to the original PDF.
 
+**If images fail to load**, select the guide title and use the direct PNG link above each page. For offline viewing, extract the project ZIP and open `guides/index.html` in a browser. Keep the folders together.
+
 ## Assembly
 
 | [Rev A1 · Timer retrofit](a1-retrofit.md) | [Rev A2 · Assembly and ordering](a2-assembly.md) |

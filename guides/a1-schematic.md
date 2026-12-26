@@ -9,7 +9,7 @@ The original drawing is marked **Rev A**. It shows the board before the timer re
 
 ## Rev A1 before retrofit
 
-[Open full-size PNG](images/a1-schematic-1.png)
+[Open full-size PNG](images/a1-schematic-1.png) · [Direct PNG](images/a1-schematic-1.png?raw=true)
 
 [![Original U608 plug, ATmega32U4, 74ACT244, ISP header and jumper connections before the timer was added.](images/a1-schematic-1.png)](images/a1-schematic-1.png)
 
