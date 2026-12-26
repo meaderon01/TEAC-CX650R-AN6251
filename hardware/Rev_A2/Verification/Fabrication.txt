@@ -1,0 +1,47 @@
+CX-650R   /   Rev A2   /   Fabrication geometry audit
+Original 27 x 36 mm profile and 34 plated component holes preserved.
+Vias  78 unchanged, R18 +5V via moved, one GND via added. All 80 are plated through.
+A1 CAD vs A1 Gerber  161 pad names, locations and nets match.
+New CAD vs supplied Gerber  168 pad names, locations and nets match.
+Original pad geometry matched at 159 of 161 positions.
+  Repositioned existing lands  R18.1, R18.2
+Plug verified  24 contacts, 2.54 mm pitch, 15.24 mm row spacing, 0.90 mm drills.
+Plated drills  80 x 0.30 mm, 24 x 0.90 mm, 10 x 1.00 mm
+No net changes outside the new driver and its two former NC pins.
+  TMS_DRV    U2.32   R19.1
+  TMS_GATE   R19.2   R20.1   Q1.1
+  TMS_OUT    J1.20   Q1.3
+  GND        R20.2   Q1.2
+Top mask  168 openings aligned to lands. Minimum opening spacing 0.2500 mm.
+Bottom mask  34 openings aligned to lands. Minimum opening spacing 0.8400 mm.
+Top paste  133 openings aligned to lands. Minimum opening spacing 0.2500 mm.
+Inner 1  GND pour continuous after drill subtraction. 29/29 plated contacts joined. Pour gap 0.20050 mm.
+Inner 2  +5V pour continuous after drill subtraction. 23/23 plated contacts joined. Pour gap 0.20050 mm.
+Physical connectivity  60 separate networks including isolated pins. No opens, shorts or orphan copper.
+All joins needed for connectivity also survive 20% trace narrowing with fixed pads and pours.
+Minimum unlike-net gap (mm)  Top 0.18050   Inner 1 0.18050   Inner 2 0.18050   Bottom 0.18050
+Narrowest routed trace 0.160 mm. Minimum copper to edge 0.3500 mm.
+Minimum drill edge gaps (mm)  Other net copper 0.31050   Other hole 0.44330   Annular ring 0.1300
+  TMS_DRV    0.19059 mm on Top, trace to J1.20 on TMS_OUT at 121.120,-94.190
+  TMS_GATE   0.22205 mm on Top, R20.1 to trace on DIR at 125.850,-99.140
+  TMS_OUT    0.19059 mm on Top, J1.20 to trace on TMS_DRV at 119.770,-94.400
+Minimum drill edge to a surface-mount or test land 0.22500 mm.
+
+Outer-layer unlike-net comparisons  145755 pairs
+Trace width sensitivity   Both outer layers. Centerlines, pads, pours and holes fixed.
+Minimum gap in mm                   20% narrower      Nominal    20% wider
+  trace to trace                         0.22200      0.19000      0.15800
+  trace to via                           0.19683      0.18083      0.16483
+  trace to PTH                           0.20100      0.18500      0.16900
+  trace to SMD                           0.19890      0.18290      0.16690
+  via to via                             0.18330      0.18330      0.18330
+  via to PTH                             0.18050      0.18050      0.18050
+  via to SMD                             0.19500      0.19500      0.19500
+  PTH to PTH                             0.84000      0.84000      0.84000
+  PTH to SMD                             0.39500      0.39500      0.39500
+  SMD to SMD                             0.25000      0.25000      0.25000
+  Overall                                0.18050      0.18050      0.15800
+Width stress test only. This does not model fabrication tolerances or minimum finished trace width.
+PASS   Nominal artwork and plated drill geometry only.
+Method  Distance between geometric cores minus radii. Contact by overlap on each layer plus interlayer plated annuli.
+Scope  KiCad positive copper with straight segments and filled polygons. No stack registration, component or hardware simulation.

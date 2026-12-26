@@ -1,0 +1,9 @@
+* -text
+*.md text eol=lf
+*.sh text eol=lf
+*.hex -text
+*.ps1 -text
+*.pdf binary
+*.png binary
+*.glb binary
+*.zip binary

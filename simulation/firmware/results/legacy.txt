@@ -1,0 +1,34 @@
+     gates from 2122.03 to 2461.89 ms, second width 119.99 ms
+PASS Cold TIMER REC, erased EEPROM, no user input or EEPROM change (REV)
+PASS 20 us permit loss stops recording without resuming (REV)
+PASS Second cold power cycle starts recording again (REV)
+PASS 20 us STOP drops REC without resuming (REV)
+PASS Protected timer recording request becomes playback only (REV)
+PASS Returning permit cannot upgrade playback to REC (REV)
+PASS TIMER PLAY with writable tape (REV)
+PASS TIMER PLAY with protected tape (REV)
+PASS Opposite old EEPROM direction ignored and EEPROM left intact (REV)
+     gates from 2122.03 to 2461.90 ms, second width 120.00 ms
+PASS Cold TIMER REC, erased EEPROM, no user input or EEPROM change (FWD)
+PASS 20 us permit loss stops recording without resuming (FWD)
+PASS Second cold power cycle starts recording again (FWD)
+PASS 20 us STOP drops REC without resuming (FWD)
+PASS Protected timer recording request becomes playback only (FWD)
+PASS Returning permit cannot upgrade playback to REC (FWD)
+PASS TIMER PLAY with writable tape (FWD)
+PASS TIMER PLAY with protected tape (FWD)
+PASS Opposite old EEPROM direction ignored and EEPROM left intact (FWD)
+PASS TIMER OFF no movement
+PASS Former STOP + PAUSE sequence cannot request a probe or write data
+     MCUSR = 2
+PASS Non-clean startup suppressed
+     MCUSR = 4
+PASS Non-clean startup suppressed
+     MCUSR = 5
+PASS Non-clean startup suppressed
+     MCUSR = 8
+PASS Non-clean startup suppressed
+PASS JP1 open inhibits launch
+PASS Visible REC held at power-up blocks launch
+PASS Conflicting directions cancel launch
+PASS 27 compiled-image checks

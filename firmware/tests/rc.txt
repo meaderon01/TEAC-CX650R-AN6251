@@ -1,0 +1,14 @@
+TEAC R638-641, C617-618. Independent ideal branches. No ESR or switch loss.
+PLAY at 5 V  initial 50.0 mA, steady 0.495 mA, fall to 20% 0.539 ms, rise to 80% 52.78 ms
+REC at 5 V  initial 100.0 mA, steady 0.990 mA, fall to 20% 0.539 ms, rise to 80% 52.78 ms
+Illustrative sweep 4.8/5 V, R +/-5%, C +/-20%, 1 or 2 parallel paths.
+PASS 108 combinations. Slowest 20% fall 0.680 ms and 80% rise 66.55 ms.
+20%/80% are illustrative voltage crossings, not measured logic thresholds.
+Shared switch sensitivity at 4.8 V, nominal components, both branches charged.
+Ideal 4.8 V PC7 high, 1k series and 10k load -> 4.364 V gate.
+R =  0.05 ohms, initial 95.90 mA, steady 0.950 mA, steady J1.20 0.05 mV, fall to 20% 0.540 ms
+R =  5.30 ohms, initial 86.80 mA, steady 0.949 mA, steady J1.20 5.03 mV, fall to 20% 0.597 ms
+R =  7.50 ohms, initial 83.48 mA, steady 0.949 mA, steady J1.20 7.12 mV, fall to 20% 0.622 ms
+R = 20.00 ohms, initial 68.57 mA, steady 0.947 mA, steady J1.20 18.93 mV, fall to 20% 0.760 ms
+R = 50.00 ohms, initial 48.00 mA, steady 0.941 mA, steady J1.20 47.06 mV, fall to 20% 1.095 ms
+Resistance is assumed constant. Verify the exact part under load with a scope.

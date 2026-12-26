@@ -1,0 +1,53 @@
+TEAC CX-650R  /  AN6251 replacement  /  Rev A2  /  5 V, 16 MHz
+Prototype. Test one assembled board before releasing a production run.
+
+Read ../../programming/Reference/CX650R_A2_Guide.pdf. Page 1 shows the assembly and page 2 shows copper
+connections at the timer driver. Page 3 has order settings and the printed
+fit check. Page 4 covers initial programming and record protection.
+
+ORDER
+Use the three matching files in 01_Order_38. First upload the Gerber ZIP,
+then the BOM and CPL. Select top assembly, four layers, 1.6 mm FR-4 and
+HASL as on the earlier order. Confirm placement and availability.
+Check Q1, U1, U2 and Y1 against page 1. The actual lead positions take
+priority over rotation numbers. Never mix Rev A1 and Rev A2 parts files.
+
+The standard set includes 35 SMD parts plus three top headers. For the
+surface-mount-only option, replace BOTH CSVs with the 02_SMD_only_35 pair.
+Use the same Gerbers. In either case, fit two turned-pin 1x12 strips on
+the underside of J1 and supply two 2.54 mm shunts separately. TP1 is bare.
+A populated board still needs programming. See ../../programming/START_HERE.txt.
+
+DESIGN
+Open KiCad/CX650R_AIO.kicad_pro with KiCad 10. The project includes the
+symbols and footprints. CX650R_A2_EasyEDA_Import.zip is a flat copy for
+KiCad project import. EasyEDA conversion has not been validated. Use the
+supplied direct Gerbers for the checked design. If editing, refill pours
+and recheck schematic parity, plane connections, rules and placement.
+The KiCad 10.0.8 exports and independent Gerber checks are in Verification.
+The GLB is an assembly illustration with nominal component bodies and pins.
+A mesh warning for a small silk contour under U2 affects the 3D model only.
+The manufacturing artwork comes directly from KiCad.
+
+REVISION
+Q1 2N7002 in SOT-23, R19 1 kOhm and R20 10 kOhm in 0603 occupy the front
+right edge. R18 remains the 10 kOhm HWB pull-up. It moved from (24.35,13.05)
+to (24.00,11.10) mm measured right and down from the upper left corner.
+U2 lead 32 (PC7) drives Q1 gate pin 1 through R19. R20 goes from gate to
+ground. Q1 source pin 2 goes to ground and drain pin 3 to J1 pin 20.
+No external wire, timer parts or permanent pull-up on pin 20 are needed.
+The 24 contacts and header positions are unchanged. The included firmware
+is StockStop v1.3, with no change to its logic or hardware pin assignment.
+
+LIMITS
+The design checks cannot establish the deck's timer load, contact fit,
+startup waveform or record protection. Check one board in the actual deck.
+Set TIMER to OFF when finished. With JP2 installed, TIMER REC can record
+again on a clean restart and overwrite a writable cassette.
+
+References
+https://jlcpcb.com/partdetail/2N7002/C8545
+https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly
+https://www.protoflow.ai/library/parts/C8545
+KiCad standard footprints attributed to KiCad Libraries contributors.
+https://www.kicad.org/libraries/license/

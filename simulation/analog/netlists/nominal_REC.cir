@@ -1,0 +1,44 @@
+CX650R A2 REC | nominal | local MOS fit, no vendor macro
+.temp 25
+.options method=gear maxord=2 reltol=3e-6 vntol=1e-7 abstol=1e-10
+Vdeck rail 0 4.8
+Vdrive src 0 PULSE(0 4.8 1m 20n 20n 119.99998m 0.22875)
+Rpad src pc7 25
+R19 pc7 gate 1000
+R20 gate 0 10000
+* Q1.1 gate, Q1.2 source, Q1.3 drain. Vsense isolates channel current.
+Vsense pin20 qd 0
+M1 qd gate 0 0 CJ7002 L=10u W=10u
+.model CJ7002 NMOS(level=1 vto=1.5759980428 kp=0.86791399407 rd=0.76266586002 rs=0 lambda=0 tnom=25)
+Cgs gate 0 45p
+Cgd gate pin20 5p
+Cds pin20 0 20p
+Rprobe pin20 0 100Meg
+* TM2 playback, U607 pins 2 and 5.
+Rs902b pin20 s2 0.15
+R638 s2 tm2 100
+R639 rail tm2 10000
+Re617 tm2 y2 0.5
+C617 y2 0 3.3u
+X607a tm2 rail ttl
+X607b tm2 rail ttl
+* TM1 additional REC request, U616 pin 10.
+Rs902a pin20 s1 0.15
+R640 s1 tm1 100
+R641 rail tm1 10000
+Re618 tm1 y1 0.5
+C618 y1 0 3.3u
+X616 tm1 rail ttl
+.subckt ttl x rail
+Bload 0 x I=(max(0,(v(rail)-0.7-v(x))/4000))*0.5*(1-tanh((v(x)-1.31)/0.16))-(5u)*0.5*(1+tanh((v(x)-1.65)/0.16))
+.ends ttl
+.tran 4e-05 0.45075 0 4e-05
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=10
+run
+wrdata trace.dat v(pc7) v(gate) v(pin20) v(tm2) v(tm1) i(Vsense)
+quit
+.endc
+.end

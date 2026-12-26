@@ -1,0 +1,7 @@
+ngspice calibration check at 25 C. These are fit points, not independent validation.
+PASS  typical    Vth    Vgs=1.600 V   Vds=1.6000 V    expected    0.250 mA    fitted    0.250 mA
+PASS  typical    R5     Vgs=5.000 V   Vds=0.0550 V    expected   50.000 mA    fitted   50.000 mA
+PASS  typical    R10    Vgs=10.000 V   Vds=0.4500 V    expected  500.000 mA    fitted  500.000 mA
+PASS  stress     Vth    Vgs=2.500 V   Vds=2.5000 V    expected    0.250 mA    fitted    0.250 mA
+PASS  stress     R5     Vgs=5.000 V   Vds=0.3500 V    expected   50.000 mA    fitted   50.000 mA
+PASS  stress     R10    Vgs=10.000 V   Vds=2.5000 V    expected  500.000 mA    fitted  500.000 mA

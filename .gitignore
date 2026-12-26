@@ -1,0 +1,21 @@
+# Programmer snapshots contain chip flash and EEPROM. Keep them private.
+Readback-*/
+*.bin
+*.elf
+*.o
+*.a
+*.map
+*.log
+build/
+__pycache__/
+*.pyc
+*.kicad_prl
+*.lck
+*-backups/
+*.bak
+~*
+.DS_Store
+Thumbs.db
+.env
+.env.*
+trace.dat

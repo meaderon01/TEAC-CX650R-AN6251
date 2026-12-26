@@ -1,0 +1,13 @@
+AVR Memory Usage
+----------------
+Device: atmega32u4
+
+Program:   11590 bytes (35.4% Full)
+(.text + .data + .bootloader)
+
+Data:        343 bytes (13.4% Full)
+(.data + .bss + .noinit)
+
+
+5fe70ab76277d17875284602d2d92637d3d5cca409321b5a81399e6ff17ac746  TEAC6251_v13.hex
+7db45bcded5ec1d260bc0bc156e19d61d51360b720f1d11964b54ed4cd85ce35  TEAC6251_v13.bin

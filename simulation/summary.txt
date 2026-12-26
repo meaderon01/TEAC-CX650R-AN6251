@@ -1,0 +1,28 @@
+PASS 205 SPICE scenarios including OFF, 12 named active scenarios and 192 sweep rows.
+PLAY pin20_at_5ms_V maximum 0.034509
+PLAY assert_ms maximum 0.942604
+PLAY release_ms maximum 24.156950
+PLAY peak_mA maximum 61.493215
+REC pin20_at_5ms_V maximum 0.054173
+REC assert_ms maximum 1.043648
+REC release_ms maximum 23.624143
+REC peak_mA maximum 106.999214
+PASS 102 PLAY FWD protected PLAY
+PASS 102 PLAY FWD writable PLAY
+PASS 102 PLAY REV protected PLAY
+PASS 102 PLAY REV writable PLAY
+PASS 102 REC FWD protected PLAY
+PASS 102 REC FWD writable REC
+PASS 102 REC REV protected PLAY
+PASS 102 REC REV writable REC
+PASS none OFF normal JP2 closed STOP
+PASS FWD REC normal JP2 open PLAY
+PASS FWD REC stuck JP2 closed STOP
+PASS FWD REC omit_rec2 JP2 closed STOP
+PASS FWD REC tab_loss JP2 closed STOP
+PASS REV REC normal JP2 open PLAY
+PASS REV REC stuck JP2 closed STOP
+PASS REV REC omit_rec2 JP2 closed STOP
+PASS REV REC tab_loss JP2 closed STOP
+PASS 825 replay runs, including 204 protected REC requests, 0 REC commands in protected cases.
+PASS original 27 v1.3 regression checks.

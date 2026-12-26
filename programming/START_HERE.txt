@@ -1,0 +1,75 @@
+TEAC CX-650R  /  U608 replacement  /  StockStop v1.3
+
+Open CX650R_v1.3_Instructions.pdf. Both all-in-one boards use the same
+firmware. Use the folder matching the REV label printed on your PCB.
+Leave the files together when extracting. No need to compile.
+
+Rev_A1    First ten boards. Pin 20 needs the 2N7002 retrofit for timer use.
+          See Reference/CX650R_A1_2N7002_Solder_Map.pdf.
+Rev_A2    Timer driver on the board. No retrofit.
+Source    Arduino sketch, both required headers, build and test scripts.
+Reference Timer results, Rev A1 solder map and Rev A2 board guide.
+
+These files target the dedicated ATmega32U4-AU PCB, 5 V, 16 MHz.
+The classic ATmega328P Nano is the programmer only. Do not run the
+installer on the original Pro Micro breadboard or an unrelated board.
+
+1. Unplug the deck. Remove the adapter. Remove BOTH shunts, JP1 and JP2.
+   Never connect the Nano while the adapter is installed in the deck.
+
+2. Install Arduino AVR Boards. Connect the Nano by itself. In Arduino IDE
+   select Arduino Nano, the right processor and the Nano COM port.
+   Upload File > Examples > 11.ArduinoISP > ArduinoISP to the Nano.
+   Close Serial Monitor and disconnect USB before wiring.
+
+3. On the adapter, look at the parts with ISP at the bottom. J2 pin 1
+   is the lower-left square pad. Confirm +5 V and GND before powering.
+
+   J2 pin     Signal     Classic Nano
+      1       MISO       D12
+      2       +5 V       5V
+      3       SCK        D13
+      4       MOSI       D11
+      5       RESET      D10
+      6       Ground     GND
+
+4. Connect Nano USB as the only power. Open PowerShell inside Rev_A1
+   or Rev_A2 as appropriate. Replace COM5 with your Nano's port.
+
+   .\Nano-AIO.ps1 -Port COM5 -CheckOnly
+
+   Expect chip 1E-95-87 and CHECK OK. If you see Already verified,
+   skip step 5. Stop on an error. Keep the dated Readback folder.
+
+5. Only if the read-only check passes and you intend to erase the target,
+   run the following command and type ERASE at the confirmation prompt.
+
+   .\Nano-AIO.ps1 -Port COM5
+
+   This clears the target application, bootloader and EEPROM, sets the
+   fuses for direct startup and verifies the image. Leave USB connected
+   until PASS. If interrupted or if verification fails, keep the board
+   out of the deck and both jumpers open.
+
+6. Unplug USB. Disconnect all six leads. Power off before changing any
+   jumpers. After checking the bare adapter, fit JP1 RUN only. Leave JP2
+   REC off. Install with the deck unplugged. Test with TIMER OFF and a
+   disposable cassette before checking timer operation. See page 2.
+
+Windows script policy
+   Review Nano-AIO.ps1 first. Verify its hash with
+   Get-FileHash .\Nano-AIO.ps1 -Algorithm SHA256
+   Compare with the matching revision entry in SHA256SUMS.txt. If the
+   file is trusted, use Properties > Unblock if present. If your personal
+   PC permits it, run this single-process check in the same folder.
+
+   powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Nano-AIO.ps1 -Port COM5 -CheckOnly
+
+   Only after CHECK OK, repeat the same command without -CheckOnly to
+   install. Do not change system policy or override a managed restriction.
+
+Recording
+   JP2 closed enables the physical REC signal. With TIMER at REC, every
+   clean startup can erase a writable cassette. A covered tab hole can
+   allow recording. A faulty or stuck REC key can mimic a timer recording
+   request. Leave TIMER at OFF after tests. Do not use a valuable tape.

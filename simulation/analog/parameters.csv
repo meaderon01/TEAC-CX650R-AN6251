@@ -1,0 +1,7 @@
+name,v,stress,ttl,ron,series,bias,c617,c618,pc7,r19,r20,drop,esr,capscale
+nominal,4.8,False,normal,0.15,100,10000,3.3,3.3,25,1000,10000,0,0.5,1
+nominal5,5,False,normal,0.15,100,10000,3.3,3.3,25,1000,10000,0,0.5,1
+stress,4.75,True,heavy,1,105,9500,3.96,3.96,80,1010,9900,0.5,2,3
+slow_release,4.75,True,slow,1,105,10500,3.96,3.96,80,1010,9900,0.5,2,3
+high_supply,5.25,False,normal,0.01,95,10000,3.96,3.96,20,990,10100,0,0.05,1
+unequal,4.75,True,heavy,1,105,9500,2.64,3.96,80,1010,9900,0.0,2,3

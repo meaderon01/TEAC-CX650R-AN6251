@@ -1,0 +1,9 @@
+StockStop v1.3   /   image integrity only
+
+Image identical to CX650R_A1_v1.3.zip release.
+11590 data bytes. All Intel HEX records pass checksum.
+HEX SHA-256    5fe70ab76277d17875284602d2d92637d3d5cca409321b5a81399e6ff17ac746
+Flash SHA-256  7db45bcded5ec1d260bc0bc156e19d61d51360b720f1d11964b54ed4cd85ce35
+Full 32 KiB flash reconstructed with unused space filled with FF.
+Upper 4 KiB blank. Only the two revision labels in Nano-AIO.ps1 changed.
+This is a file check. No chip has been programmed or tested.
